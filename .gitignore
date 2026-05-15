@@ -1,0 +1,5 @@
+cadena_custodia.db
+__pycache__/
+*.pyc
+.venv/
+.env
